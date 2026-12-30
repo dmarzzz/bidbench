@@ -81,4 +81,4 @@ The raw sample shows what the underlying bid data looks like. It holds 64 consec
 The code is under the MIT licence. The data keeps its own terms:
 
 - `data/markets.json` and the price counts in `data/prompts.json` are adapted from [ethPandaOps Xatu](https://github.com/ethpandaops/xatu-data), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected time windows, merged duplicate records, kept one parent block per slot, took the highest bid across relays and rounded down to microETH.
-- `data/raw/` comes from the [Relayscan bid archive](https://bidarchive.relayscan.io/), CC0. We kept the first 64 slots of each day's file and dropped polling records that have no builder key.
+- `data/raw/` comes from the [Relayscan bid archive](https://bidarchive.relayscan.io/), CC0. We kept 64 slots from each day, starting at 00:00:23 UTC, and dropped polling records that have no builder key.
